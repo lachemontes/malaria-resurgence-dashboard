@@ -1,8 +1,10 @@
 # Malaria Resurgence
 
+[![Tests](https://github.com/lachemontes/malaria-resurgence-dashboard/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/lachemontes/malaria-resurgence-dashboard/actions/workflows/tests.yml)
+
 By Zaide Montes
 
-**[Live demo](#)** *(add link after deploying to Streamlit Cloud)* | **[How I built this](ANALYSIS.md)**
+**[Live demo](https://malaria-resurgence-dashboard-rudye7utl2arqubrimbkou.streamlit.app/)** | **[How I built this](ANALYSIS.md)**
 
 Some countries got malaria incidence down to nearly nothing, then lost that ground. Colombia is one of them: incidence fell from 24 cases per 1,000 people at risk in 2000 to a low of about 5.5 in 2014, then climbed back to around 15 by 2024. This dashboard finds that pattern across countries, and compares it directly against Africa, which carries the large majority of the world's malaria burden but tells a different kind of story than Latin America's resurgence pattern.
 
@@ -37,6 +39,15 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+To run the unit tests:
+
+```bash
+pip install pytest
+python -m pytest -v
+```
+
+The same tests run on every push and pull request with GitHub Actions.
 
 ## Where the data comes from
 
